@@ -1,0 +1,27 @@
+body{
+    font-family: Arial;
+    background-color: rgb(219, 220, 234);
+    margin: 20px;
+}
+
+h1{
+    color: blue;
+}
+
+h2{
+    color: darkgreen;
+}
+
+img{
+    border: 2px solid black;
+}
+
+a{
+    color: red;
+    text-decoration: none;
+}
+
+footer{
+    text-align: center;
+    margin-top: 20px;
+}
